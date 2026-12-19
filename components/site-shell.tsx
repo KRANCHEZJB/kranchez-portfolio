@@ -32,7 +32,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <div className="container footer-inner">
           <div><Link href="/" className="brand footer-brand"><span className="brand-mark">K</span><span>KRANCHEZ<span className="brand-dot">.</span><small>FRANCIS GACHOKI</small></span></Link><p>Technology, engineered with purpose.</p></div>
           <div className="footer-links"><Link href="/projects">Projects</Link><Link href="/forex">Forex research</Link><Link href="/contact">Contact</Link></div>
-          <div className="footer-social"><a href="https://github.com/KRANCHEZJB" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18}/></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18}/></a></div>
+          <div className="footer-social"><a href="https://github.com/KRANCHEZJB" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18}/></a><a href="https://www.linkedin.com/in/francis-gachoki-323447289/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18}/></a></div>
         </div>
         <div className="container copyright">© {new Date().getFullYear()} Francis Gachoki · KRANCHEZ. All rights reserved.</div>
       </footer>
